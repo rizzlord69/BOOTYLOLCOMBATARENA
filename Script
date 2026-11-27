@@ -1,16 +1,6 @@
 --!nocheck
 --[[
-	A R E N A   S I L E N T   A I M   ·   built from your Scout dump of "Arena Starter" (PlaceId 17604093381)
-
-	How it works (all from the dump):
-	  Your shots are client-side hitscan: HitscanProjectile calls workspace:Raycast(origin, direction, params)
-	  with a ~1000 stud direction, then the game reports origin / hit position / hit part to the server with
-	  Remotes.FireBulletEvent. This script picks a target near your crosshair every frame and, when that
-	  Raycast comes from HitscanProjectile and is YOUR bullet, swaps the direction for one pointing at the
-	  target. The game then computes the hit itself, so what it reports to the server stays self-consistent.
-
-	Tap the little panel on the left: ON/OFF, target part, FOV -/+.
-	Panel line "rays / mine / redirected" shows whether the hook is catching your bullets.
+ yeah
 ]]
 
 local CONFIG = {
